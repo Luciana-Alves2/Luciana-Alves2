@@ -49,8 +49,8 @@ Estou em constante evolução, desenvolvendo projetos e aprimorando minhas habil
 ## 📊 Estatísticas
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Luciana-Alves2&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Luciana-Alves2&layout=compact&theme=dracula"/>
+  <img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Luciana-Alves2&show_icons=true&theme=dracula"/>
+  <img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Luciana-Alves2&layout=compact&theme=dracula"/>
 </p>
 
 <p align="center">
